@@ -41,7 +41,7 @@ npm start
 7. Your extension should now be loaded and ready to use!
 
 ## 📦 How to sync with the template
-1. Simply run `npx bxm setup` in Terminal to get all the latest updates from the **Browser Extension Manager Template** template.
+1. Simply run `npx mgr setup` in Terminal to get all the latest updates from the **Browser Extension Manager Template** template.
 
 ## 🌎 Publishing your extension
 1. Run `npm run build` in Terminal to build your extension for production in every browser.

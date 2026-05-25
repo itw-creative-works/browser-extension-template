@@ -4,7 +4,7 @@
   "description": "Browser extension template that builds for Chrome, Firefox, & Opera.",
   "private": true,
   "scripts": {
-    "start": "npm install && npx bxm setup && npm start"
+    "start": "npm install && npx mgr setup && npm start"
   },
   "author": {
     "name": "ITW Creative Works",
